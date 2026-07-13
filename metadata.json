@@ -1,0 +1,6 @@
+{
+  "name": "PCB Path Finder",
+  "description": "The ultimate guidance portal for high school PCB (Physics, Chemistry, Biology) students to discover courses, colleges, careers, exams, and scholarships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
